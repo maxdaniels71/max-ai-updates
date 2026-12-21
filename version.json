@@ -1,7 +1,7 @@
 {
-  "version": "1.1.5",
-  "url": "https://github.com/maxdaniels71/max-ai-updates/releases/download/v1.1.5/Aevorix.AI.exe",
-  "download_url": "https://github.com/maxdaniels71/max-ai-updates/releases/download/v1.1.5/Aevorix.AI.exe",
-  "sha256": "825ae8f8d2cd4b7be880ff2723399addb1da372c6236ceb621e5040dbe656a23",
-  "notes": "Small bug fixes"
+  "version": "1.1.6",
+  "url": "https://github.com/maxdaniels71/max-ai-updates/releases/download/v1.1.6/Aevorix%20AI.exe",
+  "download_url": "https://github.com/maxdaniels71/max-ai-updates/releases/download/v1.1.6/Aevorix%20AI.exe",
+  "sha256": "41fc948fd8b31f426318caf7218cfffa5f3e096c1c98a6afe915419db7cc6399",
+  "notes": "1.5x speed"
 }
